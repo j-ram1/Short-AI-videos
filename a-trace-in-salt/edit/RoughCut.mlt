@@ -1,0 +1,98 @@
+<mlt title="Shotcut version 24.01" producer="main">
+  <profile width="720" height="1280" progressive="1" sample_aspect_num="1" sample_aspect_den="1" display_aspect_num="9" display_aspect_den="16" frame_rate_num="24" frame_rate_den="1" colorspace="709" />
+  <producer id="pblack">
+    <property name="resource">black</property>
+    <property name="mlt_service">color</property>
+    <property name="length">500</property>
+  </producer>
+  <playlist id="background">
+    <entry producer="pblack" in="0" out="499" />
+  </playlist>
+  <producer id="pPicture.mp4">
+    <property name="resource">Picture.mp4</property>
+    <property name="mlt_service">avformat</property>
+    <property name="length">500</property>
+  </producer>
+  <playlist id="V1">
+    <property name="shotcut:video">1</property>
+    <property name="shotcut:name">V1</property>
+    <entry producer="pPicture.mp4" in="0" out="35" />
+    <entry producer="pPicture.mp4" in="36" out="62" />
+    <entry producer="pPicture.mp4" in="63" out="86" />
+    <entry producer="pPicture.mp4" in="87" out="135" />
+    <entry producer="pPicture.mp4" in="136" out="165" />
+    <entry producer="pPicture.mp4" in="166" out="204" />
+    <entry producer="pPicture.mp4" in="205" out="232" />
+    <entry producer="pPicture.mp4" in="233" out="283" />
+    <entry producer="pPicture.mp4" in="284" out="322" />
+    <entry producer="pPicture.mp4" in="323" out="410" />
+    <entry producer="pPicture.mp4" in="411" out="445" />
+    <entry producer="pPicture.mp4" in="446" out="499" />
+  </playlist>
+  <producer id="pSpeech.wav">
+    <property name="resource">Speech.wav</property>
+    <property name="mlt_service">avformat</property>
+    <property name="length">500</property>
+  </producer>
+  <playlist id="A1">
+    <property name="shotcut:audio">1</property>
+    <property name="shotcut:name">A1</property>
+    <entry producer="pSpeech.wav" in="0" out="499" />
+  </playlist>
+  <producer id="pMusic.wav">
+    <property name="resource">Music.wav</property>
+    <property name="mlt_service">avformat</property>
+    <property name="length">500</property>
+  </producer>
+  <playlist id="A2">
+    <property name="shotcut:audio">1</property>
+    <property name="shotcut:name">A2</property>
+    <entry producer="pMusic.wav" in="0" out="499" />
+  </playlist>
+  <producer id="pEffects.wav">
+    <property name="resource">Effects.wav</property>
+    <property name="mlt_service">avformat</property>
+    <property name="length">500</property>
+  </producer>
+  <playlist id="A3">
+    <property name="shotcut:audio">1</property>
+    <property name="shotcut:name">A3</property>
+    <entry producer="pEffects.wav" in="0" out="499" />
+  </playlist>
+  <tractor id="main">
+    <property name="shotcut">1</property>
+    <track producer="background" />
+    <track producer="V1" />
+    <track producer="A1" hide="video" />
+    <track producer="A2" hide="video" />
+    <track producer="A3" hide="video" />
+    <transition>
+      <property name="a_track">0</property>
+      <property name="b_track">1</property>
+      <property name="mlt_service">mix</property>
+      <property name="always_active">1</property>
+      <property name="sum">1</property>
+    </transition>
+    <transition>
+      <property name="a_track">0</property>
+      <property name="b_track">2</property>
+      <property name="mlt_service">mix</property>
+      <property name="always_active">1</property>
+      <property name="sum">1</property>
+    </transition>
+    <transition>
+      <property name="a_track">0</property>
+      <property name="b_track">3</property>
+      <property name="mlt_service">mix</property>
+      <property name="always_active">1</property>
+      <property name="sum">1</property>
+    </transition>
+    <transition>
+      <property name="a_track">0</property>
+      <property name="b_track">4</property>
+      <property name="mlt_service">mix</property>
+      <property name="always_active">1</property>
+      <property name="sum">1</property>
+    </transition>
+  </tractor>
+</mlt>
