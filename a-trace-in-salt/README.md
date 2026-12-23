@@ -6,6 +6,8 @@ A mother recognises the eight-petalled flower she carved into her son’s boots.
 
 Download from GitHub · [Full film](https://raw.githubusercontent.com/j-ram1/Short-AI-videos/main/a-trace-in-salt/film.mp4) · [Promo](https://raw.githubusercontent.com/j-ram1/Short-AI-videos/main/a-trace-in-salt/promo.mp4)
 
+[Watch with English captions](https://cdn.jsdelivr.net/gh/j-ram1/Short-AI-videos@main/a-trace-in-salt/international.mp4) · [Download MP4](https://raw.githubusercontent.com/j-ram1/Short-AI-videos/main/a-trace-in-salt/international.mp4) · [English SRT](edit/English.srt) · [Review XML](edit/Review.xml)
+
 ## Inside the edit
 
 At 13.5 seconds the ten prints appear in time with the footsteps. Two impressions line up to reveal why the trail is impossible.

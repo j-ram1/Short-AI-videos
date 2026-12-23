@@ -6,6 +6,8 @@ A woman keeps calling her late mother’s number. Her brother answers with a rec
 
 Download from GitHub · [Full film](https://raw.githubusercontent.com/j-ram1/Short-AI-videos/main/her-voice/film.mp4) · [Promo](https://raw.githubusercontent.com/j-ram1/Short-AI-videos/main/her-voice/promo.mp4)
 
+[Watch with English captions](https://cdn.jsdelivr.net/gh/j-ram1/Short-AI-videos@main/her-voice/international.mp4) · [Download MP4](https://raw.githubusercontent.com/j-ram1/Short-AI-videos/main/her-voice/international.mp4) · [English SRT](edit/English.srt) · [Review XML](edit/Review.xml)
+
 ## Inside the edit
 
 The recording continues over the cut to the daughter’s face. At the end, she asks her brother the same question her mother used to ask her.
