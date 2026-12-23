@@ -1,10 +1,10 @@
 # Her Voice · అమ్మ గొంతు
 
-**[Watch promo · 28 seconds](promo.mp4)**　|　[Complete story · 39 seconds](film.mp4)　|　[Telugu subtitles](edit/Telugu.srt)
+**[Watch promo · 28 seconds](https://cdn.jsdelivr.net/gh/j-ram1/Short-AI-videos@main/her-voice/promo.mp4)**　|　[Complete story · 39 seconds](https://cdn.jsdelivr.net/gh/j-ram1/Short-AI-videos@main/her-voice/film.mp4)　|　[Telugu subtitles](edit/Telugu.srt)
 
 A woman keeps calling her late mother’s number. Her brother answers with a recording she thought she had lost.
 
-If GitHub shows a file preview, use **View raw** or **Download** to play the MP4.
+Download from GitHub · [Full film](https://raw.githubusercontent.com/j-ram1/Short-AI-videos/main/her-voice/film.mp4) · [Promo](https://raw.githubusercontent.com/j-ram1/Short-AI-videos/main/her-voice/promo.mp4)
 
 ## Inside the edit
 

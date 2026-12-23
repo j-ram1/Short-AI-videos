@@ -1,6 +1,12 @@
 # Telugu short films
 
-Three independent stories, each with a vertical promo and a complete film. Select a title for the video links, Telugu subtitles, timeline and code.
+Watch three original Telugu stories with narration and subtitles. Choose a full film or a short vertical promo. Each title opens the project files and editing notes.
+
+| Project | Full film | Promo | Download MP4 from GitHub |
+|---|---|---|---|
+| [**Three Bells**](three-bells/) | [Watch film · 67s](https://cdn.jsdelivr.net/gh/j-ram1/Short-AI-videos@main/three-bells/film.mp4) | [Watch promo · 24s](https://cdn.jsdelivr.net/gh/j-ram1/Short-AI-videos@main/three-bells/promo.mp4) | [Film](https://raw.githubusercontent.com/j-ram1/Short-AI-videos/main/three-bells/film.mp4) · [Promo](https://raw.githubusercontent.com/j-ram1/Short-AI-videos/main/three-bells/promo.mp4) |
+| [**A Trace in Salt**](a-trace-in-salt/) | [Watch film · 65s](https://cdn.jsdelivr.net/gh/j-ram1/Short-AI-videos@main/a-trace-in-salt/film.mp4) | [Watch promo · 21s](https://cdn.jsdelivr.net/gh/j-ram1/Short-AI-videos@main/a-trace-in-salt/promo.mp4) | [Film](https://raw.githubusercontent.com/j-ram1/Short-AI-videos/main/a-trace-in-salt/film.mp4) · [Promo](https://raw.githubusercontent.com/j-ram1/Short-AI-videos/main/a-trace-in-salt/promo.mp4) |
+| [**Her Voice**](her-voice/) | [Watch film · 39s](https://cdn.jsdelivr.net/gh/j-ram1/Short-AI-videos@main/her-voice/film.mp4) | [Watch promo · 28s](https://cdn.jsdelivr.net/gh/j-ram1/Short-AI-videos@main/her-voice/promo.mp4) | [Film](https://raw.githubusercontent.com/j-ram1/Short-AI-videos/main/her-voice/film.mp4) · [Promo](https://raw.githubusercontent.com/j-ram1/Short-AI-videos/main/her-voice/promo.mp4) |
 
 | [Three Bells](three-bells/) | [A Trace in Salt](a-trace-in-salt/) | [Her Voice](her-voice/) |
 |---|---|---|

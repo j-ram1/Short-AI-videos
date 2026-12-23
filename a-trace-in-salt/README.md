@@ -1,10 +1,10 @@
 # A Trace in Salt · ఉప్పులో జాడ
 
-**[Watch promo · 21 seconds](promo.mp4)**　|　[Complete story · 65 seconds](film.mp4)　|　[Telugu subtitles](edit/Telugu.srt)
+**[Watch promo · 21 seconds](https://cdn.jsdelivr.net/gh/j-ram1/Short-AI-videos@main/a-trace-in-salt/promo.mp4)**　|　[Complete story · 65 seconds](https://cdn.jsdelivr.net/gh/j-ram1/Short-AI-videos@main/a-trace-in-salt/film.mp4)　|　[Telugu subtitles](edit/Telugu.srt)
 
 A mother recognises the eight-petalled flower she carved into her son’s boots. That same flower appears beside four victims.
 
-If GitHub shows a file preview, use **View raw** or **Download** to play the MP4.
+Download from GitHub · [Full film](https://raw.githubusercontent.com/j-ram1/Short-AI-videos/main/a-trace-in-salt/film.mp4) · [Promo](https://raw.githubusercontent.com/j-ram1/Short-AI-videos/main/a-trace-in-salt/promo.mp4)
 
 ## Inside the edit
 
